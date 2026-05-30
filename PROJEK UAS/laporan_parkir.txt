@@ -1,0 +1,2106 @@
+Plat      : N 2833 YAY
+Masuk     : 2
+Keluar    : 1
+Durasi    : 23 jam
+Biaya     : 46000
+------------------------
+Plat      : n 2833 yay
+Masuk     : 2
+Keluar    : 3
+Durasi    : 1 jam
+Biaya     : 2000
+----------------------------
+Plat      : n 2727 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+----------------------------
+Plat      : N 7474 YSY
+Masuk     : 23
+Keluar    : 3
+Durasi    : 4 jam
+Biaya     : 8000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2332 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : bd 2662 hd
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 2728 ysy
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : n 222 yay
+Masuk     : 23
+Keluar    : 23
+Durasi    : 24 jam
+Biaya     : 48000
+------------------------
+Plat      : B 1387 DKC
+Masuk     : 5
+Keluar    : 12
+Durasi    : 7 jam
+Biaya     : 14000
+------------------------
+Plat      : AG 3746 AO
+Masuk     : 23
+Keluar    : 2
+Durasi    : 3 jam
+Biaya     : 6000
+------------------------
+Plat      : N 2833 YAY
+Masuk     : 11
+Keluar    : 2
+Durasi    : 15 jam
+Biaya     : 30000
+------------------------
